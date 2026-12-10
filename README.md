@@ -1,12 +1,18 @@
+<p align="center">Eyni anda iki sorğu /next endpoint-inə gəldikdə (race condition) eyni müştərinin iki dəfə çağırılmasının qarşısını almaq üçün ən etibarlı yol verilənlər bazası səviyyəsində kilidləmə</p>
+
 <p align="center">
   <img src="https://www.manubes.com/wp-content/uploads/2025/03/crud-infografik-1600-1000.png" alt="ProjectLab Panel Banner" />
 </p>
+
+<p align="center">Tranzaksiya açılır, növbəti gözləyən müştəri seçilir və sətir kilidlənir. İkinci sorğu kilidlənmiş sətri keçərək növbəti müştərini götürür.</p>
 
 Core Service Methods
 
 # ProjectLab Panel API
 
 Base URL: `/api/ProjectLab_panel`
+
+
 
 An updated in-memory, thread-safe ASP.NET Core Web API leveraging `ConcurrentStack` and `Interlocked` operations to manage customer records, status tracking, and waiting queue mechanics.
 
