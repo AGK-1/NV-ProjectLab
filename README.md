@@ -1,10 +1,11 @@
-<p align="center">Eyni anda iki sorğu /next endpoint-inə gəldikdə (race condition) eyni müştərinin iki dəfə çağırılmasının qarşısını almaq üçün ən etibarlı yol verilənlər bazası səviyyəsində kilidləmə</p>
+<h2 align="center">Eyni anda iki sorğu /next endpoint-inə gəldikdə (race condition) eyni müştərinin iki dəfə çağırılmasının qarşısını almaq üçün ən etibarlı yol verilənlər bazası səviyyəsində kilidləmə</h2>
+<h2 align="center">Tranzaksiya açılır, növbəti gözləyən müştəri seçilir və sətir kilidlənir. İkinci sorğu kilidlənmiş sətri keçərək növbəti müştərini götürür.</h2>
 
 <p align="center">
   <img src="https://www.manubes.com/wp-content/uploads/2025/03/crud-infografik-1600-1000.png" alt="ProjectLab Panel Banner" />
 </p>
 
-<p align="center">Tranzaksiya açılır, növbəti gözləyən müştəri seçilir və sətir kilidlənir. İkinci sorğu kilidlənmiş sətri keçərək növbəti müştərini götürür.</p>
+
 
 Core Service Methods
 
